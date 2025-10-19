@@ -1,0 +1,142 @@
+:root{
+  --bg:#33ff00;
+  --bg-2:#42da1c;
+  --accent:#33ff00;
+  --chip:#33ff00;
+  --text:#33ff00;/*Resumo das habilidades*/
+  --muted:#000000;
+  --white:#000000;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.411);
+  --radius: 18px;
+}
+*{box-sizing:border-box}
+html,body{margin:0; padding:0;}
+header{
+  background-color: #000000;
+  padding: 10px;
+  margin: 30px;
+  position:fixed;
+  z-index: 1000;
+  border-radius:20px;
+}
+header a{
+  color: #ffffff;
+  text-decoration:none ;
+  font-size: 120%;
+
+  
+}
+body{
+  font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color:var(--text);
+  background:#f5f7fb00;
+  line-height:1.5;
+}
+
+.page{
+  max-width:1000px;
+  margin:22px auto;
+  background:var(--white);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  overflow:hidden;/*Deixa as bordas do lado esqerdo curvas*/
+  display:grid;
+  grid-template-columns: 320px 1fr;
+  min-height: 1200px;
+}
+
+/* Lateral esquerda */
+.sidebar{
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+  color:#000000;
+  padding:36px 28px 40px;
+  position:relative;
+}
+.contacto {
+  display: flex;
+  gap: 15px;
+}
+
+.contact a {
+  color: #000000;
+  font-size: 32px;
+  transition: 0.3s;
+  text-decoration: none;
+  
+}
+
+.contact a:hover {
+  color: #00c853;
+}
+.avatar-wrap{
+  display:flex; justify-content:center; margin-bottom:22px;
+}
+.avatar{
+  width:140px; height:140px; border-radius:50%;
+  object-fit:cover; border:6px solid rgb(0, 0, 0);
+  box-shadow: 0 10px 20px rgba(0,0,0,.25);
+  background:#000000;
+}
+.Sobre h2{color:#000000; font-size:20px; letter-spacing:.4px; margin:8px 0 10px}
+.Sobre p{font-size:13.5px; color:#000000; margin:0 0 14px}
+.content .nome .span{
+    color: #00FF08;
+    
+    font-family: Arial;
+
+}
+
+.contact{margin:18px 0}
+.contact-item{display:flex; gap:10px; align-items:center; font-size:14px; padding:8px 0}
+.contact-item .icon{width:22px; height:22px; display:inline-grid; place-items:center; background:rgba(255, 255, 255, 0.247); border-radius:50%}
+
+.block{margin-top:22px}
+.chip-title{
+  display:inline-block;
+  background:rgb(0, 0, 0);
+  color:#ffffff; padding:8px 14px; border-radius:999px; font-size:14px; font-weight:600;
+  letter-spacing:.3px;
+}
+.list{margin:12px 0 0 6px; padding:0 0 0 14px}
+.list li{margin:8px 0; font-size:14px}
+
+/* Conteúdo principal */
+.content{padding:42px 40px}
+
+.top{
+  display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:30px
+}
+.name{color:var(--accent); line-height:1.05}
+.name h1{margin:0; font-size:44px; font-weight:800; letter-spacing:.3px}
+.name .role{margin-top:6px; color:#ffffff; font-weight:600}
+
+.section{margin-top:22px}
+.section h3{font-size:18px; color:#000000; margin:0 0 12px; font-weight:800; letter-spacing:.3px}
+
+.pill{display:inline-block; background:var(--accent); color:#000000; padding:10px 16px; border-radius:999px; font-size:14px; font-weight:700}
+
+.timeline{display:flex; flex-direction:column; gap:18px}
+.item{background:#3bd814; border:1px solid #33ff00; border-radius:14px; padding:14px 16px}
+.item h4{margin:0 0 2px; font-size:16px; color:#000000}
+.meta{font-size:13px; color:#000000; font-weight:600; margin-bottom:8px}
+.item p{margin:0; color:#000000; font-size:14px}
+
+.education .item{background:#3bd814}
+
+.skills .row{display:grid; grid-template-columns: 1fr 120px; align-items:center; gap:16px; padding:10px 0}
+.bar{height:8px; background:#ffffff; border-radius:999px; overflow:hidden}
+.bar > span{display:block; height:100%; background:var(--accent); width:0}
+[data-value="78"] > span{width:78%}
+[data-value="81"] > span{width:81%}
+
+/* Responsivo */
+@media (max-width: 860px){
+  .page{grid-template-columns:1fr}
+  .sidebar{order:2}
+  .content{order:1}
+  .name h1{font-size:36px}
+}
+@media print{
+  body{background:#fff}
+  .page{box-shadow:none; margin:0}
+}

@@ -1,0 +1,151 @@
+header{
+  background-color:  #33ff00;
+  padding: 10px;
+  margin: 30px;
+  position:fixed;
+  z-index: 1000;
+  border-radius:20px;
+}
+header a{
+  color: #000;
+  text-decoration:none ;
+  font-size: 150%;}
+
+  
+/* Fundo preto e texto claro */
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #0f0;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  background-color: #111;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+h3 {
+  color: #0f0;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Campos de entrada */
+input, select, textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #222;
+  color: #fff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Botões verdes */
+button {
+  background-color: #0f0;
+  color: #000;
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #00cc00;
+  transform: scale(1.05);
+}
+
+/* Checkbox e radio alinhados */
+input[type="checkbox"], input[type="radio"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/* Título principal */
+h1 {
+  text-align: center;
+  color: #0f0;
+  margin-bottom: 30px;
+}
+
+/* Cada formulário em coluna (um abaixo do outro) */
+form {
+  display: flex;
+  flex-direction: column;
+  background-color: #111;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+/* Subtítulo dos formulários */
+h2 {
+  color: #0f0;
+  text-align: center;
+}
+
+/* Inputs, selects e textarea */
+input, select, textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #222;
+  color: #fff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Fieldsets (multi-etapas) */
+fieldset {
+  border: 1px solid #0f0;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+legend {
+  color: #0f0;
+  padding: 0 10px;
+}
+
+/* Botões verdes */
+button {
+  background-color: #0f0;
+  color: #000;
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+  background-color: #00cc00;
+  transform: scale(1.05);
+}
